@@ -30,6 +30,26 @@ Habilita a retificação e o cancelamento de retificação do PAA.
 
 Ativa a nova tela de receitas previstas do PAA (em substituição ao fluxo legado).
 
+### `paa-proxima-vigencia`
+
+Permite elaborar o PAA da próxima vigência ao mesmo tempo que o vigente. Também permite elaborar em período encerrado ainda dentro da carência.
+
+**Com a flag ativa**
+
+- Backend:
+  - criar PAA informando o período: vigente, próxima vigência ou encerrado dentro da carência, sempre respeitando o mês/ano de abertura;
+  - classificar a vigência do PAA no serializer (`vigencia`);
+  - no `paa-vigente-e-anteriores`, retorna o PAA da próxima vigência e `tem_periodo_proxima_vigencia` indica se deve exibir a seção de Próxima Vigência, e inclui a listagem dos PAAs em elaboração;
+- Frontend:
+  - novo botão "Elaborar novo PAA" (`regrasBotaoElaboracao`);
+  - Em Vigentes e Anteriores, nova seção de próxima vigência só quando o período existe;
+  - PAA ativo guardado no Session Storage, com isso, cada PAA carregado em abas distintas no browser obtem seus próprios dados.
+
+**Com a flag inativa**
+
+- O fluxo legado continua: um único PAA, no período vigente.
+- O backend recusa criar PAA de próxima vigência (`proxima_vigencia_desabilitada`).
+
 ### `execucao-paa`
 
 Exibe o submenu **Execução do PAA**.

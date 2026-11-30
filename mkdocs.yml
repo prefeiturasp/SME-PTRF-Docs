@@ -10,6 +10,8 @@ nav:
           - 'UE':
                 - 'Despesas da Escola': funcionalidades/ue/Despesas da Escola.md
                 - 'Membros': funcionalidades/ue/Membros.md
+                - 'PAA':
+                    - 'Plano Anual de Atividades': funcionalidades/ue/PAA/Plano Anual de Atividades.md
           - 'DRE':
                 - 'Acompanhamento de PC': funcionalidades/dre/Acompanhamento de PC.md
           - 'SME':
