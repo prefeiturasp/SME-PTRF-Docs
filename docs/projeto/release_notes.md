@@ -2,6 +2,25 @@
 
 Aplicação *SIG.Escola* da Secretaria de Educação da cidade de São Paulo.
 
+### 10.5.0 - 03/12/26
+#### PTRF (Sprint 46)
+* 162381 - [SME] Parametrizações: Períodos do PAA: Incluir campo Mês/Ano de elaboração do PAA no cadastro e consulta de períodos
+* 159042 - [UE] Elaboração/PAA vigente e anterior: Validar condições para elaboração e geração do PAA de próxima vigência em paralelo ao PAA vigente
+* 160385 - [UE] PAA vigente e anterior: Incluir nova seção antes da seção do Plano Vigente para exibir o PAA da próxima vigência
+* 159062 - [UE] Histórico de Membros: Alterar nomenclatura de Presidente do Conselho Fiscal para Conselheiro e retirar numeração dos vogais
+* 161575 - [SME] Parametrizações: Períodos do PAA: Não permitir sobreposição dos períodos do PAA
+* 159053 - [UE] Histórico de Membros: Anonimização dos dados do presidente na edição de membro
+* 161790 - [UE] Histórico de Membros: Exibir representação Servidor para Presidente e Vice Presidente na edição de membro
+* 159051 - [UE] Histórico de membros: Verificar período inicial para permitir informar data de início dos membros após o início do mandato
+* 161837 - [DRE] Dados da Diretoria: Comissões: Incluir identificação de contador e número do CRC nos membros das comissões
+* 161851 - [DRE] Consolidado das PCs: Ata de apresentação do Parecer Técnico Conclusivo: Edição, Visualização da ata e Geração: Identificação de Contador e controle de ausência dos membros da comissão
+* 154718 - [UE] PAA 2: Relatórios:  Incluir o campo Descrição na Ata de apresentação e Retificação (visualização e geração)
+* 159185 - [DRE] Ata de Parecer Técnico: Não permitir gerar ata sem indicação de técnicos ou comissão responsável pela análise da PC
+* 161785 - [TEC] Cobertura de testes unitários
+* 161787 - [TEC] Padronização da documentação de PEP
+* 161734 - [UE] Divergência entre data de aquisição e referência de período em situação patrimonial
+* 162393 - [UE] Não habilita campo classificação do crédito no cadastro de estorno
+
 ### 10.4.0 - 18/11/26
 #### PTRF (Sprint 45)
 * 160299 - [UE] PAA: Elaboração: Criar estrutura para permitir elaboração de PAA próxima vigência (Parte 1)
